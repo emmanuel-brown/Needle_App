@@ -1,5 +1,5 @@
 import { Image } from 'expo-image';
-import { Platform, StyleSheet } from 'react-native';
+import { Platform, StyleSheet, Text, View } from 'react-native';
 
 import { HelloWave } from '@/components/HelloWave';
 import ParallaxScrollView from '@/components/ParallaxScrollView';
@@ -16,6 +16,9 @@ export default function HomeScreen() {
           style={styles.reactLogo}
         />
       }>
+      <View className='bg-blue-500 rounded-full size-24 items-center justify-center translate-x-4'>
+        <Text className='text-white'>Something</Text>
+      </View>
       <ThemedView style={styles.titleContainer}>
         <ThemedText type="title">Welcome!</ThemedText>
         <HelloWave />
