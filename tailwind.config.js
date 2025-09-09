@@ -6,5 +6,6 @@ module.exports = {
     theme: {
         extend: {},
     },
+    darkMode: process.env.DARK_MODE ? process.env.DARK_MODE : 'media',
     plugins: [],
 }

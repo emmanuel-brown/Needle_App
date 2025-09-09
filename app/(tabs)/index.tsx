@@ -16,7 +16,7 @@ export default function HomeScreen() {
           style={styles.reactLogo}
         />
       }>
-      <View className='bg-blue-500 rounded-full size-24 items-center justify-center translate-x-4'>
+      <View className='bg-blue-500 rounded-full size-24 items-center justify-center'>
         <Text className='text-white'>Something</Text>
       </View>
       <ThemedView style={styles.titleContainer}>
